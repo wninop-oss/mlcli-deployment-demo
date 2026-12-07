@@ -1,0 +1,20 @@
+[project]
+name = "mlcli" # nombre del proyecto
+version = "0.1.0" # versión del proyecto
+description = "CLI para modelo de detección de trabajos fraudulentos" # descripción
+authors = [
+    {name="Juan Lara", email="julara@unal.edu.co"},
+    ] # autores con correo.
+
+dependencies = [
+    "scikit-learn >= 1.2.1", # depende de sklearn
+    "mlflow >= 2.1.1" # depende de mlflow
+    ]
+
+[build-system]
+requires = [
+        "setuptools", "wheel"
+        ]
+
+[project.scripts]
+mlcli = "mlcli:main" # cli

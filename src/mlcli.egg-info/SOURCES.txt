@@ -1,0 +1,8 @@
+mlcli.py
+pyproject.toml
+mlcli.egg-info/PKG-INFO
+mlcli.egg-info/SOURCES.txt
+mlcli.egg-info/dependency_links.txt
+mlcli.egg-info/entry_points.txt
+mlcli.egg-info/requires.txt
+mlcli.egg-info/top_level.txt

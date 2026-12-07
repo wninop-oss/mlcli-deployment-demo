@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: mlcli
+Version: 0.1.0
+Summary: CLI para modelo de detección de trabajos fraudulentos
+Author-email: Juan Lara <julara@unal.edu.co>
+Requires-Dist: scikit-learn>=1.2.1
+Requires-Dist: mlflow>=2.1.1
